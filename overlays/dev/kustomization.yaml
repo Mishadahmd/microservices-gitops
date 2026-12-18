@@ -5,14 +5,14 @@ resources:
 - ../../base
 images:
 - name: lab/frontend
-  newName: docker.io/your-dockerhub-user/gitops-frontend
-  newTag: bootstrap
+  newName: docker.io/mishadahamed/gitops-frontend
+  newTag: 32b692adc93ea7f9b24a523df19f73b14167d67f-50332261278-1
 - name: lab/user-service
-  newName: docker.io/your-dockerhub-user/gitops-user-service
-  newTag: bootstrap
+  newName: docker.io/mishadahamed/gitops-user-service
+  newTag: 32b692adc93ea7f9b24a523df19f73b14167d67f-50332261278-1
 - name: lab/product-service
-  newName: docker.io/your-dockerhub-user/gitops-product-service
-  newTag: bootstrap
+  newName: docker.io/mishadahamed/gitops-product-service
+  newTag: 32b692adc93ea7f9b24a523df19f73b14167d67f-50332261278-1
 - name: lab/order-service
-  newName: docker.io/your-dockerhub-user/gitops-order-service
-  newTag: bootstrap
+  newName: docker.io/mishadahamed/gitops-order-service
+  newTag: 32b692adc93ea7f9b24a523df19f73b14167d67f-50332261278-1
