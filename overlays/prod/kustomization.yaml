@@ -1,0 +1,23 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: shop-prod
+resources:
+- ../../base
+images:
+- name: lab/frontend
+  newName: docker.io/your-dockerhub-user/gitops-frontend
+  newTag: bootstrap
+- name: lab/user-service
+  newName: docker.io/your-dockerhub-user/gitops-user-service
+  newTag: bootstrap
+- name: lab/product-service
+  newName: docker.io/your-dockerhub-user/gitops-product-service
+  newTag: bootstrap
+- name: lab/order-service
+  newName: docker.io/your-dockerhub-user/gitops-order-service
+  newTag: bootstrap
+replicas:
+- name: frontend
+  count: 2
+- name: product-service
+  count: 2
